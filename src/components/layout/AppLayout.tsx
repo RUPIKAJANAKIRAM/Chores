@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { Header } from './Header'
-import { CalendarView } from '@/components/calendar/CalendarView'
-import { TeamMemberList } from '@/components/team/TeamMemberList'
-import { CompletionHistory } from '@/components/history/CompletionHistory'
+import { CalendarPage } from '@/pages/CalendarPage'
+import { TeamPage } from '@/pages/TeamPage'
+import { HistoryPage } from '@/pages/HistoryPage'
 
 type Tab = 'calendar' | 'team' | 'history'
 
@@ -13,9 +13,9 @@ export function AppLayout() {
     <div className="min-h-screen bg-background">
       <Header activeTab={activeTab} onTabChange={setActiveTab} />
       <main className="container mx-auto px-4 py-6">
-        {activeTab === 'calendar' && <CalendarView />}
-        {activeTab === 'team' && <TeamMemberList />}
-        {activeTab === 'history' && <CompletionHistory />}
+        {activeTab === 'calendar' && <CalendarPage />}
+        {activeTab === 'team' && <TeamPage />}
+        {activeTab === 'history' && <HistoryPage />}
       </main>
     </div>
   )

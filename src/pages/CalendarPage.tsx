@@ -1,16 +1,16 @@
 import { useState } from 'react'
 import { format } from 'date-fns'
-import { CalendarHeader } from './CalendarHeader'
-import { MonthView } from './MonthView'
-import { WeekView } from './WeekView'
+import { CalendarHeader } from '@/components/calendar/CalendarHeader'
+import { MonthView } from '@/components/calendar/MonthView'
+import { WeekView } from '@/components/calendar/WeekView'
 import { ChoreForm } from '@/components/chores/ChoreForm'
-import { ChoreDetails } from './ChoreDetails'
+import { ChoreDetails } from '@/components/calendar/ChoreDetails'
 import { useUIStore } from '@/stores/uiStore'
 import { useChoreStore } from '@/stores/choreStore'
 import { useHistoryStore } from '@/stores/historyStore'
 import type { ChoreInstance, RecurrencePattern } from '@/types'
 
-export function CalendarView() {
+export function CalendarPage() {
   const [isFormOpen, setIsFormOpen] = useState(false)
   const [selectedChore, setSelectedChore] = useState<ChoreInstance | null>(null)
   const [editingChore, setEditingChore] = useState<string | null>(null)

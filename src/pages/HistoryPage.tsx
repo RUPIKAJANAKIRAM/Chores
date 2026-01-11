@@ -8,7 +8,7 @@ import { useTeamStore } from '@/stores/teamStore'
 import { useChoreStore } from '@/stores/choreStore'
 import { getTextColorForBackground } from '@/constants/colors'
 
-export function CompletionHistory() {
+export function HistoryPage() {
   const recordsRaw = useHistoryStore((state) => state.records)
   const removeRecord = useHistoryStore((state) => state.removeRecord)
   const getMemberById = useTeamStore((state) => state.getMemberById)

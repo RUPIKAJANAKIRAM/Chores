@@ -1,12 +1,12 @@
 import { useState, useMemo } from 'react'
 import { Plus, Pencil, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { TeamMemberForm } from './TeamMemberForm'
+import { TeamMemberForm } from '@/components/team/TeamMemberForm'
 import { useTeamStore } from '@/stores/teamStore'
 import { getTextColorForBackground } from '@/constants/colors'
 import type { TeamMember } from '@/types'
 
-export function TeamMemberList() {
+export function TeamPage() {
   const [isFormOpen, setIsFormOpen] = useState(false)
   const [editingMember, setEditingMember] = useState<TeamMember | undefined>()
 
